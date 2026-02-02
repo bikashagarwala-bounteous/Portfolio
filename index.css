@@ -1,22 +1,22 @@
 .root {}
 
 :root {
-    --bg: #0b0f14;
-    --panel: #0f1720;
-    --muted: #94a3b8;
-    --text: #e6eef6;
-    --accent: #7dd3fc;
-    --glass: rgba(255, 255, 255, 0.03);
-    --radius: 10px;
-}
-
-:root[data-theme='light'] {
     --bg: #f7fafc;
     --panel: #ffffff;
     --muted: #475569;
     --text: #0b1220;
     --accent: #0369a1;
     --glass: rgba(0, 0, 0, 0.04);
+    --radius: 10px;
+}
+
+:root[data-theme='dark'] {
+    --bg: #0b0f14;
+    --panel: #0f1720;
+    --muted: #94a3b8;
+    --text: #e6eef6;
+    --accent: #7dd3fc;
+    --glass: rgba(255, 255, 255, 0.03);
 }
 
 * {
@@ -41,12 +41,12 @@ body {
     max-width: 1100px;
     margin: 0 auto;
     padding: 24px;
-    display: flex;
     align-items: center;
     gap: 16px;
 }
 
 .nav {
+    display: flex;
     justify-content: space-between;
     align-items: center;
     position: sticky;
@@ -122,7 +122,7 @@ input:checked+.slider:after {
 
 .hero {
     padding: 48px 24px;
-    height: 100vh;
+    min-height: 60vh;
 }
 
 .hero-inner {
@@ -132,12 +132,12 @@ input:checked+.slider:after {
 }
 
 .avatar {
-    width: 256px;
-    height: 506px;
+    width: 128px;
+    height: 128px;
     border-radius: 999px;
     object-fit: cover;
     box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
-    border: 2px solid rgba(255, 255, 255, 0.04)
+    border: 2px solid rgba(255, 255, 255, 0.04);
 }
 
 .hero-text h1 {
@@ -207,13 +207,23 @@ input:checked+.slider:after {
 
 .card-image {
     height: 140px;
+    width: 100%;
     background: linear-gradient(135deg, var(--accent), #6ee7b7);
     border-radius: 8px;
     margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #032
+    color: #032;
+}
+
+.card img.card-image {
+    height: 140px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: block;
 }
 
 .card-body {
@@ -222,9 +232,10 @@ input:checked+.slider:after {
 
 .footer {
     margin-top: 32px;
-    justify-content: center;
     color: var(--muted);
-    font-size: 14px
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
 }
 
 @media (max-width:640px) {
@@ -232,8 +243,24 @@ input:checked+.slider:after {
         padding: 16px
     }
 
+    .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nav-items {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
     .hero-inner {
         flex-direction: column;
-        align-items: flex-start
+        align-items: flex-start;
+        gap: 16px;
     }
+
+    .avatar { width: 96px; height: 96px }
+
+    .hero { min-height: auto; padding: 28px 16px }
 }

@@ -32,7 +32,8 @@
             <div class="hero-text">
                 <h1 class="hero-title">Hi, I'm Bikash</h1>
                 <div class="designation">SE Intern @Bounteous x Accolite</div>
-                <p>I transform ideas into robust, production-ready applications. Specializing in modern web technologies and cloud architecture.</p>
+                <p>I transform ideas into robust, production-ready applications. Specializing in modern web technologies
+                    and cloud architecture.</p>
             </div>
         </div>
     </header>
@@ -40,84 +41,99 @@
     <main>
         <section id="about" class="container about">
             <h2>About</h2>
-            <p>I build high-performance systems that handle real traffic. Currently an Software Engineer Intern at
-                Bounteous x Accolite and formerly an SDE at KomfyTrip.
+            <div>
+                <p>I build high-performance systems that handle real traffic. Currently an Software Engineer Intern at
+                    Bounteous x Accolite and formerly an SDE at KomfyTrip.</p>
+
+                <br />
+                <b>Engineering Impact:</b>
+                <p> At KomfyTrip: Engineered backend services handling 10k+ daily flight queries. Optimized architecture
+                    using FastAPI and Redis to reduce API response latency by 40% and improve booking success rates to
+                    92%.
+                </p>
+
+                <p> Open Source: Active contributor to Kestra (created the official Dropbox Plugin). I focus on solving
+                    complex integration and file-handling problems in distributed systems.</p>
+
+                <p> Leadership: Previously led technical strategy as the Web Tech Lead for GDGC-AEC, mentoring
+                    developers
+                    and bridging the gap between student projects and production standards.</p>
+
+                <br />
+
+
+                <b>Technical Stack:</b>
+
+
+                <p>Core: Python (FastAPI), Java (Spring Boot), JavaScript (Next.js)</p>
 
 
 
+                <p>Infrastructure & Data: Redis, Celery, PostgreSQL, MongoDB, Docker</p>
 
-                Engineering Impact:
+                <p>I am always looking for the next complex system to optimize.</p>
 
-
-
-
-                At KomfyTrip: Engineered backend services handling 10k+ daily flight queries. Optimized architecture
-                using FastAPI and Redis to reduce API response latency by 40% and improve booking success rates to 92%.
-
-
-
-
-                Open Source: Active contributor to Kestra (created the official Dropbox Plugin). I focus on solving
-                complex integration and file-handling problems in distributed systems.
-
-
-
-
-                Leadership: Previously led technical strategy as the Web Tech Lead for GDGC-AEC, mentoring developers
-                and bridging the gap between student projects and production standards.
-
-
-
-
-
-
-
-                Technical Stack:
-
-
-
-
-                Core: Python (FastAPI), Java (Spring Boot), JavaScript (Next.js)
-
-
-
-
-                Infrastructure & Data: Redis, Celery, PostgreSQL, MongoDB, Docker
-
-
-
-
-                I am always looking for the next complex system to optimize.</p>
+            </div>
         </section>
 
         <section id="experience" class="container experience">
-            <h2>Experience</h2>
+            <h2>Prior Experience</h2>
             <div class="exp-list">
                 <div class="exp-item">
                     <h3>Full Stack Developer | KomfyTrip</h3>
-                    <p>Engineered backend services handling 10k+ daily flight queries. Optimized architecture using
-                        FastAPI and Redis to reduce API response latency by 40% and improve booking success rates to
-                        92%.</p>
+                    <ul>
+                        <li>Spearheaded the end-to-end technical development for all core business
+                            verticals (flights,
+                            hotels, holidays, activities), shaping the product from initial concept to a full-scale,
+                            multi-service
+                            platform.</li>
+                        <li>Engineered scalable backend search services (FastAPI, Redis) for 10k+ daily
+                            flight queries,
+                            slashing API response times by 40% and increasing query throughput by 45%.</li>
+                        <li>Led the server-side re-engineering of the booking workflow using Celery and
+                            MongoDB,
+                            improving the booking success rate from 70% to 92% by automating ticketing and payment
+                            verification.
+                        </li>
+                        <li>Optimized frontend performance by 35% by implementing Next.js Server-Side
+                            Rendering (SSR)
+                            and integrating Zustand and TanStack Query for efficient server-state synchronization.</li>
+                    </ul>
                 </div>
             </div>
         </section>
+
+
 
         <section id="projects" class="container projects">
             <h2>Projects</h2>
             <div class="grid">
                 <article class="card">
                     <img class="card-image" src="Clooney.webp" alt="" srcset="" />
-                    <div class="card-body">An agentic system using a hybrid LLM architecture (Gemini Pro/Flash) for
-                        high-fidelity frontend replication. Features include structural scaffolding to prevent API
-                        timeouts and successful integration of interactivity (UX) cloning.</div>
+                    <div class="card-body">
+                        <p>AI-Powered Web App Cloning Agent.</p>
+
+                        <p> An agentic system using a hybrid LLM architecture (Gemini Pro/Flash) for
+                            high-fidelity frontend replication. Features include structural scaffolding to prevent API
+                            timeouts and successful integration of interactivity (UX) cloning.</p>
+                    </div>
                 </article>
                 <article class="card">
                     <img class="card-image" src="Stash.webp" alt="" srcset="">
-                    <div class="card-body">A centralized hub for organizing notes, images, and links. Built for scalability and ease of use.</div>
+                    <div class="card-body">
+                        <p>Universal content management system for personal data.</p>
+                        <p>A centralized hub for organizing notes, images, and links. Built for
+                            scalability and ease of use.</p>
+
+                    </div>
                 </article>
                 <article class="card">
                     <img class="card-image" src="FoodEase.webp" alt="" srcset="">
-                    <div class="card-body">Features live menu updates, order management, and real-time status tracking for customers.</div>
+                    <div class="card-body">
+                        <p>Restaurant management and food ordering system.</p>
+                        <p>Features live menu updates, order management, and real-time status tracking
+                            for customers.</p>
+                    </div>
                 </article>
             </div>
         </section>
@@ -130,7 +146,7 @@
     <script>
         (function () {
             const toggle = document.getElementById('theme-toggle');
-            const current = localStorage.getItem('theme') || 'dark';
+            const current = localStorage.getItem('theme') || 'light';
             document.documentElement.setAttribute('data-theme', current);
             toggle.checked = current === 'light';
             toggle.addEventListener('change', () => {
