@@ -132,8 +132,8 @@ input:checked+.slider:after {
 }
 
 .avatar {
-    width: 128px;
-    height: 128px;
+    width: 228px;
+    height: 428px;
     border-radius: 999px;
     object-fit: cover;
     box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
